@@ -4,6 +4,14 @@
 
 [**下载 Windows 简体中文语言包（ZIP）**](https://github.com/OrangeCoke1/UVR6-Chinese/raw/refs/heads/main/UVR6-zh-CN-6.0.1.zip)
 
+## 原项目与致谢
+
+- **原项目** [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui)
+- **核心开发者** Anjok07、Aufr33
+- **汉化维护** [OrangeCoke1](https://github.com/OrangeCoke1)
+
+感谢两位核心开发者和所有贡献者。本项目仅提供简体中文本地化支持。原软件版权归原作者所有，详见 [版权与许可声明](NOTICE.txt)。
+
 ## 安装
 
 1. 下载并解压整个 ZIP。请保留同一目录下的所有文件。
