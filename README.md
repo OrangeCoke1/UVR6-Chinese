@@ -15,7 +15,7 @@
 ## 安装
 
 1. 下载并解压整个 ZIP。请保留同一目录下的所有文件。
-2. 关闭 UVR 及命令行任务，双击 `Install.cmd`。若安装在其他位置，可把包含 `UVR.exe` 的文件夹拖到 `Install.cmd` 上。
+2. 將UVR6-zh-CN-6.0.1.zip 資料夾解壓縮複製到UVR6目標資料夾並執行双击 `Install.cmd`。直接安裝完成。
 3. 重新打开 UVR。简体中文系统使用“系统默认”时会自动切换。若仍是英文，按 **Ctrl + 逗号** 打开 **Settings Guide**，在 **General** 页向下找到 **Language**，选择 **中文**。
 
 默认安装位置为 `%LOCALAPPDATA%\Programs\Ultimate Vocal Remover 6`。安装程序会检查语言模板与语言包的 SHA-256 校验值。遇到其他版本或不同的同名文件会停止。请勿覆盖已有的第三方翻译。
