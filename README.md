@@ -1,8 +1,12 @@
-# UVR 6 简体中文语言包
+# UVR 6 中文语言包 · 简体中文 / 繁體中文
 
 适用于 Windows 版 Ultimate Vocal Remover **6.0.1**。这是独立维护的非官方翻译，使用 UVR 自带的语言切换功能。安装无需联网，也无需安装 Python。
 
-[**下载 Windows 简体中文语言包（ZIP）**](https://github.com/OrangeCoke1/UVR6-Chinese/raw/refs/heads/main/UVR6-zh-CN-6.0.1.zip)
+[简体中文说明](https://github.com/OrangeCoke1/UVR6-Chinese/blob/main/README.md) · [繁體中文說明](https://github.com/OrangeCoke1/UVR6-Chinese/blob/main/zh-TW/README.md)
+
+[下载简体中文 ZIP](https://github.com/OrangeCoke1/UVR6-Chinese/raw/refs/heads/main/UVR6-zh-CN-6.0.1.zip) · [下載繁體中文 ZIP](https://github.com/OrangeCoke1/UVR6-Chinese/raw/refs/heads/main/UVR6-zh-TW-6.0.1.zip)
+
+两版共用“中文”选项和相同的目标文件，只能安装一种。切换简繁体时，请先按下文说明用旧包的 `Uninstall.cmd` 卸载，再安装新包。
 
 ## 原项目与致谢
 
@@ -10,13 +14,13 @@
 - **核心开发者** Anjok07、Aufr33
 - **汉化维护** [OrangeCoke1](https://github.com/OrangeCoke1)
 
-感谢两位核心开发者和所有贡献者。本项目仅提供简体中文本地化支持。原软件版权归原作者所有，详见 [版权与许可声明](NOTICE.txt)。
+感谢两位核心开发者和所有贡献者。本项目提供中文本地化支持。原软件版权归原作者所有，详见 [版权与许可声明](NOTICE.txt)。
 
-## 安装
+## 简体中文安装
 
-1. 下载并解压整个 ZIP。请保留同一目录下的所有文件。
-2. 將UVR6-zh-CN-6.0.1.zip 資料夾解壓縮複製到UVR6目標資料夾並執行双击 `Install.cmd`。直接安裝完成。
-3. 重新打开 UVR。简体中文系统使用“系统默认”时会自动切换。若仍是英文，按 **Ctrl + 逗号** 打开 **Settings Guide**，在 **General** 页向下找到 **Language**，选择 **中文**。
+1. 退出 UVR 并停止 UVR_CLI 任务。将整个 ZIP 解压到任意文件夹，保留所有文件。无需复制到 UVR 安装目录。
+2. **默认安装**请双击解压后的 `Install.cmd`。**自定义安装**请把包含 `UVR.exe` 的文件夹拖到 `Install.cmd` 上。
+3. 重新打开 UVR。若界面仍是英文，按 **Ctrl + 逗号** 打开 **Settings Guide**，在 **General → Language** 中选择 **中文**。
 
 默认安装位置为 `%LOCALAPPDATA%\Programs\Ultimate Vocal Remover 6`。安装程序会检查语言模板与语言包的 SHA-256 校验值。遇到其他版本或不同的同名文件会停止。请勿覆盖已有的第三方翻译。
 
